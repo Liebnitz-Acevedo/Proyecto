@@ -1,0 +1,263 @@
+// .table {
+
+//     > :not(caption)>*>* {
+//         border-bottom-width: 1px !important;
+//         padding: 0.75rem 0.5rem;
+//     }
+
+//     >thead {
+//         vertical-align: bottom;
+//     }
+// }
+
+thead,
+tbody,
+tfoot,
+tr,
+td {
+    border-color: var(--cui-light);
+    border-style: solid;
+    border-width: 0;
+}
+
+th {
+    border-color: var(--cui-light);
+    border-style: solid;
+    border-width: 0;
+    background-color: #fff ;
+    font-weight: 900;
+}
+
+.table-row {
+    background-color: #fff !important;
+    text-transform: lowercase !important;
+
+    .img-pd {
+        padding: 15px;
+        width: 120px;
+    }
+
+    .special-pd {
+        vertical-align: middle;
+        text-transform: capitalize;
+    }
+}
+
+
+.tb-box-1 {
+    width: 30%;
+}
+
+.tb-box-2 {
+    width: 20%;
+}
+
+.tb-box-3 {
+    width: 10%;
+}
+
+.tb-box-4 {
+    width: 10%;
+}
+
+.tb-box-5 {
+    width: 10%;
+}
+
+.tb-box-6 {
+    width: 10%;
+}
+
+.card-table-sty {
+    border: none;
+    border-radius: 0px;
+}
+
+.status-custom {
+    background: rgba(46 184 92 / 12%);
+    display: block;
+    padding: 3px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 0;
+    border: 1px solid var(--cui-success);
+    text-transform: uppercase;
+    color: var(--cui-success);
+}
+
+
+.input-modal-custom{
+    text-align: center;
+    font-weight: 900;
+}
+
+//DETALLE DE PEDIDO
+.card-custom {
+    .card-body {
+        padding: 20px;
+
+        .row {
+            margin-top: 5px;
+
+            .order-title {
+                font-weight: 800;
+                font-size: 1.5rem;
+                color: black;
+            }
+
+            .order-subtitle {
+                text-transform: uppercase;
+                font-size: 1.1rem;
+                font-weight: 700;
+            }
+        }
+    }
+
+}
+
+.filterNavRow {
+    padding: 20px 0px 40px 0;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: space-between;
+
+    .filterNav1 {
+        width: 7%;
+    }
+
+    .filterNav2 {
+        width: 25%;
+        margin: 0;
+    }
+
+    .filterNav3 {
+        width: 20%;
+    }
+
+    .filterNav4 {
+        width: 10%;
+    }
+
+    .filterNav5 {
+        width: 26%;
+    }
+
+    .filterNav6 {
+        width: 5%;
+        margin: 0;
+    }
+
+    .filterNav7 {
+        width: 7%;
+    }
+
+    .filterNav8 {
+        width: 15%;
+    }
+}
+
+.tb-box-1ped {
+    width: 20%;
+    text-transform: capitalize;
+}
+
+.tb-box-2ped {
+    width: 20%;
+}
+
+.tb-box-3ped {
+    width: 15%;
+    text-align: center;
+}
+
+.tb-box-4ped {
+    width: 15%;
+    text-align: center;
+}
+
+.tb-box-5ped {
+    width: 15%;
+    text-align: center;
+}
+
+.tb-box-6ped {
+    width: 15%;
+    text-align: center;
+}
+
+
+.tb-box-7ped {
+    width: 15%;
+    text-align: center;
+}
+
+.modal-custom{
+
+    .btn-custom{
+        width: 90%;
+        margin-top: 15px;
+        font-weight: 800;
+        padding: 10px;
+        border: 1px solid var(--cui-primary);
+        background-color: var(--cui-primary);
+    
+        &::after {
+            border: 1px solid var(--cui-primary);
+        }
+    
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-info);
+            opacity: 1;
+            color: var(--cui-light);
+            border: 1px solid var(--cui-info);
+        }
+    }
+    
+    .btn-custom2{
+        border: 1px solid var(--cui-black);
+        background-color: var(--cui-black);
+        color: white;
+    
+        &::after {
+            border: 1px solid var(--cui-black);
+        }
+    
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-black);
+            opacity: 1;
+            color: var(--cui-dark);
+            border: 1px solid var(--cui-black);
+        }
+    }
+}
+
+.card-custom{
+    .row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .card-title{
+            margin-bottom: 0;
+        }
+    }
+}
+
+
+.btn-custom-sec-red{
+
+background-color: var( --cui-danger-light);
+
+&:hover {
+    background-color: var(--cui-danger-light);
+    color: #fff;
+    border: 1px solid #000;
+}
+}

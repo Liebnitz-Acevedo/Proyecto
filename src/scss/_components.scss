@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+:root {
+    --cui-primary: #0c74d4;
+    // --cui-secondary: #e41d1b;
+    --cui-success: #2eb85c;
+    --cui-info: #0071ae;
+    --cui-info-light: #00a2a2;
+    --cui-warning: #ffd200;
+    --cui-warning-light: #ede734;
+    --cui-danger: #e41d1b;
+    --cui-danger-light: #e55353;
+    --cui-light: #eceff1;
+    --cui-dark: #767677;
+    --cui-black: #000000;
+    --cui-white: #ffffff;
+    --cui-font-manrope: 'Manrope', sans-serif;
+    --cui-body-font-family: var(--cui-font-manrope);
+}
+
+
+//ALERTS CUSTOM
+.Toastify {
+    .Toastify__toast-container {
+        margin-top: 50px;
+        width: auto;
+    }
+
+    .Toastify__toast {
+        border-radius: 0;
+        width: 375px; //Tentativo
+    }
+
+    .Toastify__progress-bar--warning {
+        background: var(--cui-warning) !important;
+    }
+}
+
+
+//BACK BUTTOM CUSTOM
+.back-btn {
+    border: none;
+    margin-bottom: 10px;
+    padding: 0 2px 0 2px;
+    letter-spacing: 1.5px;
+    font-size: 1.1rem;
+    text-decoration: underline;
+    font-weight: 700;
+
+    svg {
+        transform: rotate(270deg);
+        margin-right: 5px;
+        padding: 2px;
+    }
+
+    &:hover {
+        background: black;
+        color: white;
+        text-decoration: none;
+        font-weight: 900;
+    }
+}
+
+//SPINNER CUSTOM
+.spinner-custom {
+    margin: 40px auto;
+    width: 75px;
+    height: 75PX;
+    display: block;
+}

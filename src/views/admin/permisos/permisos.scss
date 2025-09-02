@@ -1,0 +1,87 @@
+
+.tb-box-1prm {
+    width: 5%;
+}
+
+.tb-box-2prm {
+    width: 15%;
+}
+
+.tb-box-3prm {
+    width: 15%;
+}
+
+.tb-box-4prm{
+    width: 20%;
+}
+
+.tb-box-5prm {
+    width: 20%;
+}
+
+.tb-box-6prm {
+    width: 20%;
+}
+
+.tb-box-7prm {
+    width: 5%;
+}
+
+.tb-box-8prm {
+    width: 5%;
+}
+
+.btn-custom-icon2{
+    background: var(--cui-danger);
+    &:hover {
+        background-color: var(--cui-danger-light);
+    }
+}
+
+.input-custom{
+    border-color: var(--cui-dark);
+}
+
+.modal-custom{
+
+    .btn-custom{
+        width: 100%;
+        margin-top: 15px;
+        font-weight: 800;
+        padding: 10px;
+        border: 1px solid var(--cui-primary);
+        background-color: var(--cui-primary);
+    
+        &::after {
+            border: 1px solid var(--cui-primary);
+        }
+    
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-info);
+            opacity: 1;
+            color: var(--cui-light);
+            border: 1px solid var(--cui-info);
+        }
+    }
+    
+    .btn-custom2{
+        border: 1px solid var(--cui-black);
+        background-color: var(--cui-black);
+        color: white;
+    
+        &::after {
+            border: 1px solid var(--cui-black);
+        }
+    
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-black);
+            opacity: 1;
+            color: var(--cui-dark);
+            border: 1px solid var(--cui-black);
+        }
+    }
+}

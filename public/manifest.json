@@ -1,0 +1,15 @@
+{
+  "short_name": "Adidas",
+  "name": "Adidas - Catá logo Digital",
+  "icons": [
+    {
+      "src": "./assets/img/Performance_Logo_BWp.png",
+      "sizes": "100x100",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

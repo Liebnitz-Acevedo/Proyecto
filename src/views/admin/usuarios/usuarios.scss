@@ -1,0 +1,106 @@
+.tb-box-1us {
+    width: 5%;
+}
+
+.tb-box-2us {
+    width: 30%;
+}
+
+.tb-box-3us {
+    width: 30%;
+}
+
+.tb-box-4us {
+    width: 25%;
+}
+
+.tb-box-5us {
+    width: 5%;
+}
+
+.tb-box-6us {
+    width: 5%;
+}
+
+.btn-custom-icon2 {
+    background: var(--cui-danger);
+
+    &:hover {
+        background-color: var(--cui-danger-light);
+    }
+}
+
+.input-custom {
+    border-color: var(--cui-dark);
+}
+
+.modal-custom {
+
+    .btn-custom {
+        width: 100%;
+        margin-top: 15px;
+        font-weight: 800;
+        padding: 10px;
+        border: 1px solid var(--cui-primary);
+        background-color: var(--cui-primary);
+
+        &::after {
+            border: 1px solid var(--cui-primary);
+        }
+
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-info);
+            opacity: 1;
+            color: var(--cui-light);
+            border: 1px solid var(--cui-info);
+        }
+    }
+
+    .btn-custom2 {
+        border: 1px solid var(--cui-black);
+        background-color: var(--cui-black);
+        color: white;
+
+        &::after {
+            border: 1px solid var(--cui-black);
+        }
+
+        &:hover,
+        :active,
+        :focus {
+            background-color: var(--cui-black);
+            opacity: 1;
+            color: var(--cui-dark);
+            border: 1px solid var(--cui-black);
+        }
+    }
+}
+
+.card-custom {
+
+    .status-custom {
+        background: rgba(46 184 92 / 12%);
+        width: auto;
+        display: inline-block;
+        padding: 3px;
+        text-align: center;
+        border-radius: 10px;
+        margin: 6px 0;
+        border: 1px solid var(--cui-success);
+        text-transform: uppercase;
+        color: var(--cui-success);
+        font-size: 0.75rem;
+        padding: auto 25px;
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-right: 5px;
+    }
+
+    .status-custom2 {
+        background:  rgba(0 162 162/ 12%);
+        border: 1px solid var(--cui-info-light);
+        color: var(--cui-info-light);
+    }
+}

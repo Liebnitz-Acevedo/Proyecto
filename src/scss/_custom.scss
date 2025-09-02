@@ -1,0 +1,299 @@
+// Here you can add other styles
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+:root {
+    --cui-primary: #0c74d4;
+    // --cui-secondary: #e41d1b;
+    --cui-success: #2eb85c;
+    --cui-info: #0071ae;
+    --cui-info-light: #00a2a2;
+    --cui-warning: #c7af44;
+    --cui-warning-light: #ede734;
+    --cui-danger: #e41d1b;
+    --cui-danger-light: #e55353;
+    --cui-light: #eceff1;
+    --cui-dark: #767677;
+    --cui-black: #000000;
+    --cui-white: #ffffff;
+    --cui-font-manrope: 'Manrope', sans-serif;
+    --cui-body-font-family: var(--cui-font-manrope);
+}
+
+
+//HEADER
+.header {
+    padding: 0;
+
+    .container-fluid {
+        padding: 10px;
+
+        a,
+        svg {
+            color: var(--cui-black);
+        }
+    }
+
+    .header-divider {
+        display: none;
+    }
+
+    .container-fluid:nth-child(3) {
+        background-color: var(--cui-black);
+        padding: 10px;
+
+        a {
+            color: #fff;
+        }
+    }
+}
+
+//SIDEBAR
+.sidebar {
+    .sidebar-brand {
+        background: var(--cui-black);
+    }
+
+    .sidebar-nav {
+        background: #020202;
+
+        .nav-link {
+            color: white;
+        }
+
+        .show {
+            color: white;
+            background-color: rgba(12, 116, 212, 0.8);
+        }
+    }
+
+    .sidebar-toggler {
+        background: var(--cui-black);
+    }
+}
+
+
+//MAIN TITLE
+.title-custom {
+    font-style: italic;
+    color: var(--cui-black);
+    opacity: 1;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+//INPUTS
+.input-custom {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0px;
+
+    &::placeholder {
+        color: var(--cui-black);
+        opacity: 1;
+    }
+}
+
+.btn-outline-custom {
+    border: 1px black solid;
+    border-radius: 0px;
+
+    svg {
+        color: var(--cui-black);
+    }
+
+    &:hover {
+        border: 1px black solid;
+    }
+}
+
+//BUTTON CUSTOM
+.btn-custom {
+    border-radius: 0px;
+    position: relative;
+    border: 1px solid var(--cui-warning);
+    background-color: var(--cui-warning);
+    z-index: 0;
+    color: #000000;
+    font-weight: 600;
+
+    &::after {
+        content: '';
+        display: block;
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        width: 100%;
+        height: 100%;
+        border: 1px solid var(--cui-warning);
+        z-index: -1;
+    }
+
+    &:hover,
+    :active,
+    :focus {
+        background-color: var(--cui-warning);
+        opacity: 1;
+        color: var(--cui-light);
+        border: 1px solid var(--cui-warning);
+    }
+}
+
+.btn-custom-sec2 {
+    // padding: 5px 20px;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: var(--cui-warning);
+    border: 1px solid var(--cui-black);
+    border-radius: 0px;
+    width: 80%;
+
+    &:hover {
+        background-color: var(--cui-warning);
+        color: #fff;
+        border: 1px solid #000;
+    }
+}
+
+.btn-custom-sec {
+    // padding: 5px 20px;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: var(--cui-primary);
+    border: 1px solid var(--cui-black);
+    border-radius: 0px;
+    width: 80%;
+
+    &:hover {
+        background-color: var(--cui-info);
+        color: #fff;
+        border: 1px solid #000;
+    }
+}
+
+.btn-custom-icon {
+    border-radius: 0px;
+    border: 1px solid #000;
+    color: black;
+    background: var(--cui-primary);
+
+    &:hover {
+        background-color: var(--cui-info);
+        color: #fff;
+        border: 1px solid #000;
+    }
+}
+
+//ALIGN CUSTOM
+.mr-custom {
+    display: flex;
+    justify-content: flex-end;
+}
+
+//CONTAINER CUSTOM
+.card-custom {
+    border-radius: 0px;
+    border: none;
+    width: 100%;
+}
+
+.container-lg {
+    max-width: auto !important;
+}
+
+
+//MODAL CUSTOM
+.modal-custom {
+    .modal-dialog{
+        margin-top: 25vh;
+    }
+
+    .modal-content {
+        border-radius: 0px;
+        border: 2px solid var(--cui-black);
+        color: var(--cui-black);
+
+        .modal-header {
+            button {
+                position: absolute;
+                top: -10px;
+                right: 0px;
+                background: #fff !important;
+                color: #000;
+                opacity: 1;
+                padding: 15px;
+                border: 1px solid #000;
+                border-radius: 0px;
+
+                &::after {
+                    content: "x";
+                    display: block;
+                    position: absolute;
+                    font-size: 2rem;
+                    font-weight: 600;
+                    left: 0px;
+                    bottom: 0;
+                    width: 100%;
+                    height: 100%;
+                    z-index: 100;
+                    text-align: center;
+                }
+            }
+
+            .modal-title {
+                text-transform: uppercase;
+                font-size: 1rem;
+                font-weight: 800;
+                padding: 10px;
+            }
+        }
+
+        .modal-body {
+            padding: 35px 25px;
+            color: black;
+            font-weight: 600;
+        }
+    }
+
+}
+
+//STATUS CUSTOM
+.status-custom {
+    background: rgba(46 184 92 / 12%);
+    ;
+    display: block;
+    padding: 3px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 6px 0;
+    border: 1px solid var(--cui-success);
+    text-transform: uppercase;
+    color: var(--cui-success);
+}
+
+.status-custom2 {
+    background: rgba(242, 246, 132, 0.12);
+    ;
+    display: block;
+    padding: 3px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 6px 0;
+    border: 1px solid var(--cui-warning-light);
+    text-transform: uppercase;
+    color: var(--cui-dark);
+}
+
+.status-custom3 {
+    background: rgba(170, 35, 11, 0.12);
+    ;
+    display: block;
+    padding: 3px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 6px 0;
+    border: 1px solid var(--cui-danger-light);
+    text-transform: uppercase;
+    color: var(--cui-danger);
+}
